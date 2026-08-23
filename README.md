@@ -22,4 +22,22 @@ Day to day: AI platform and agent engineering in regulated fintech. Bedrock
 AgentCore, LangGraph, multi-agent orchestration in production, and a
 deterministic release gate in front of it rather than a second model as judge.
 
-London. Occasional [writing](https://mrwersa.medium.com/).
+### Before this
+
+My PhD at USI Lugano, 2010 to 2014, was
+[NaturalMash](https://www.youtube.com/watch?v=RHbdFQLIUxU): a web environment
+where non-programmers built working applications by writing something close to
+English, with the result live on screen as they typed. Four years went into the
+grammar, the parser and the disambiguation.
+
+A language model now does that input half in a prompt, and does it better than
+my grammar ever did. What I had wrong was which half was hard. Getting the
+intent in was never the problem. Letting someone judge whether what came back
+was right is the problem, and NaturalMash gave that away for free because the
+output was visible. Prompting removed the input difficulty and quietly took the
+feedback loop with it.
+
+The three tools above are that feedback loop, rebuilt for agents.
+
+London. [Scholar](https://scholar.google.co.uk/citations?user=GLe8YKoAAAAJ) ·
+[writing](https://mrwersa.medium.com/).
