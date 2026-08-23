@@ -35,11 +35,12 @@ the architecture as much as the tooling.
 
 ### Before this
 
-My PhD at USI Lugano, 2010 to 2014, was
-[NaturalMash](https://www.youtube.com/watch?v=RHbdFQLIUxU): a web environment
-where non-programmers built working applications by writing something close to
-English, with the result live on screen as they typed. Four years went into the
-grammar, the parser and the disambiguation.
+My PhD at USI Lugano, 2010 to 2014, sat between software engineering and
+human-computer interaction, and I built rather than only studied. The system
+was [NaturalMash](https://www.youtube.com/watch?v=RHbdFQLIUxU): a web
+environment where non-programmers built working applications by writing
+something close to English, with the result live on screen as they typed. Four
+years went into the grammar, the parser and the disambiguation.
 
 A language model now does that input half in a prompt, and does it better than
 my grammar ever did. What I had wrong was which half was hard. Getting the
