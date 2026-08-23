@@ -36,20 +36,27 @@ the architecture as much as the tooling.
 ### Before this
 
 My PhD at USI Lugano, 2010 to 2014, sat between software engineering and
-human-computer interaction, and I built rather than only studied. The system
-was [NaturalMash](https://www.youtube.com/watch?v=RHbdFQLIUxU): a web
+human-computer interaction, and I built rather than only studied.
+[NaturalMash](https://www.youtube.com/watch?v=RHbdFQLIUxU) was a web
 environment where non-programmers built working applications by writing
-something close to English, with the result live on screen as they typed. Four
-years went into the grammar, the parser and the disambiguation.
+something close to English, with the running result on screen as they typed.
 
-A language model now does that input half in a prompt, and does it better than
-my grammar ever did. What I had wrong was which half was hard. Getting the
-intent in was never the problem. Letting someone judge whether what came back
-was right is the problem, and NaturalMash gave that away for free because the
-output was visible. Prompting removed the input difficulty and quietly took the
-feedback loop with it.
+[The dissertation](https://susi.usi.ch/usi/documents/318428) is really about
+the trade-off that governs end-user programming: expressive power against
+usability. Enough power to build something non-trivial, a learning curve gentle
+enough that a non-programmer never falls off it, and every design decision
+paying for one with the other.
 
-The three tools above are that feedback loop, rebuilt for agents.
+Norman's two gulfs are the frame. NaturalMash narrowed the gulf of execution
+with natural language, and the gulf of evaluation by keeping the result visible
+and live while you worked.
+
+A language model has since closed the gulf of execution almost entirely, and
+does it better than my grammar ever did. The less discussed half is that it
+widened the other one. You cannot look at an agent's output and see whether it
+is right the way you could look at a running mashup.
+
+The three tools above are the gulf of evaluation, for agents.
 
 London. [Scholar](https://scholar.google.co.uk/citations?user=GLe8YKoAAAAJ) ·
 [Medium](https://mrwersa.medium.com/).
