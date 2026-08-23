@@ -1,6 +1,10 @@
 ### Saeed Aghaee
 
-I work on the layer that decides whether an AI agent's output is allowed to act.
+I am a software architect working in agentic AI. Fifteen years building
+systems, eight of them in regulated financial services.
+
+I work on the layer that decides whether an AI agent's output is allowed to
+act.
 
 Getting an agent to do something useful takes a weekend. Getting permission to
 let it act unattended, in a business that has auditors, is the actual project.
@@ -18,9 +22,16 @@ individually permitted actions, and flags releases that widen its reach.
 *should this release ship?* A worked example wiring both into seven checks and
 one exit code, on an agent that moves money. Runs offline, no API key.
 
-Day to day: AI platform and agent engineering in regulated fintech. Bedrock
-AgentCore, LangGraph, multi-agent orchestration in production, and a
-deterministic release gate in front of it rather than a second model as judge.
+Day to day that means Bedrock AgentCore, LangGraph, multi-agent orchestration
+in production, and a deterministic release gate in front of it rather than a
+second model as judge.
+
+I write about the same problem I design around. [The case that started
+AgentVerity](https://mrwersa.medium.com/introducing-agentverity-what-does-a-green-agent-test-prove-fa6ebbfda2d3)
+was a small routing workflow where a fully passing evaluation still hid a
+decision that changed between runs. When is a result trustworthy enough to
+become the baseline everything after it is judged against? That question shapes
+the architecture as much as the tooling.
 
 ### Before this
 
@@ -40,4 +51,4 @@ feedback loop with it.
 The three tools above are that feedback loop, rebuilt for agents.
 
 London. [Scholar](https://scholar.google.co.uk/citations?user=GLe8YKoAAAAJ) ·
-[writing](https://mrwersa.medium.com/).
+[Medium](https://mrwersa.medium.com/).
