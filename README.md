@@ -1,9 +1,9 @@
 ### Saeed Aghaee
 
-I am a software architect working in agentic AI. Fifteen years building
-systems, eight of them in regulated financial services.
+I am a software engineer, currently working on agentic AI. Fifteen years
+building systems, eight of them in regulated financial services.
 
-I work on the layer that decides whether an AI agent's output is allowed to
+My focus is the layer that decides whether an AI agent's output is allowed to
 act.
 
 Getting an agent to do something useful takes a weekend. Getting permission to
